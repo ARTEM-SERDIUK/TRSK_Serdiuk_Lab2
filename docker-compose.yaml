@@ -1,0 +1,9 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: lab2-expense-app
+    ports:
+      - "8081:8080"
+    restart: unless-stopped
